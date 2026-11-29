@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Publications · Biomolecular Simulation Group · University of Mississippi</title>
+<meta name="description" content="Peer-reviewed publications from Dr. Sushil Mishra and the Biomolecular Simulation Group.">
+<meta property="og:title" content="Publications · Biomolecular Simulation Group">
+<meta property="og:description" content="Peer-reviewed publications from Dr. Sushil Mishra and the Biomolecular Simulation Group.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <span>Department of Biomedical Engineering · School of Engineering · The University of Mississippi</span>
+    <a href="https://www.olemiss.edu" target="_blank" rel="noopener">olemiss.edu</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="20" cy="20" r="5" fill="#ce1126" stroke="none"/>
+  <circle cx="7" cy="9" r="3.5"/><circle cx="33" cy="9" r="3.5"/><circle cx="7" cy="31" r="3.5"/><circle cx="33" cy="31" r="3.5"/>
+  <line x1="10" y1="11" x2="16.5" y2="16.5"/><line x1="30" y1="11" x2="23.5" y2="16.5"/>
+  <line x1="10" y1="29" x2="16.5" y2="23.5"/><line x1="30" y1="29" x2="23.5" y2="23.5"/>
+</svg>
+      <span class="brand-text"><strong>Biomolecular Simulation Group</strong><span>The University of Mississippi</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="teaching.html">Teaching</a><a href="news.html">News</a><a href="join.html">Join</a>
+    </nav>
+  </div>
+</header>
+<section class="page-header"><div class="container"><h1>Publications</h1><p>Peer-reviewed articles, sourced from PubMed. Search or filter by year below.</p></div></section>
+<section class="section">
+  <div class="container">
+    <div class="pub-controls">
+      <input type="search" id="pub-search" placeholder="Search by title, author, journal or year" aria-label="Search publications">
+      <select id="pub-year" aria-label="Filter by year"></select>
+      <span class="pub-count" id="pub-count"></span>
+    </div>
+    <div id="pub-list"></div>
+    <p class="small muted" style="margin-top:32px">Citation metadata from PubMed (National Library of Medicine). Article links resolve through DOI where available.</p>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Biomolecular Simulation Group</h4>
+        <p>Department of Biomedical Engineering<br>The University of Mississippi<br>Brevard Hall, University, MS 38677</p>
+        <p><a href="mailto:sushil@olemiss.edu">sushil@olemiss.edu</a></p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="join.html">Join the lab</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/sushil-mishra-16335a2a/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/glycodynamics" target="_blank" rel="noopener">X / @glycodynamics</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Mishra+SK%5BAuthor%5D+AND+%28glycan+OR+lectin+OR+carbohydrate%29" target="_blank" rel="noopener">PubMed</a></li>
+          <li><a href="https://olemiss.edu/profiles/sushil.php" target="_blank" rel="noopener">Faculty profile</a></li>
+          <li><a href="https://engineering.olemiss.edu" target="_blank" rel="noopener">School of Engineering</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Biomolecular Simulation Group, The University of Mississippi.</span>
+      <span>Built as a static site. No cookies, no tracking.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+<script src="js/publications.js"></script>
+<script>
+(function () {
+  var search = document.getElementById('pub-search');
+  var yearSel = document.getElementById('pub-year');
+  var years = Array.from(new Set((window.PUBLICATIONS || []).map(function (p) { return p.year; }))).sort(function (a, b) { return b - a; });
+  yearSel.innerHTML = '<option value="all">All years</option>' + years.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join('');
+  function draw() {
+    renderPublications({ target: 'pub-list', groupByYear: true, query: search.value, year: yearSel.value });
+  }
+  search.addEventListener('input', draw);
+  yearSel.addEventListener('change', draw);
+  draw();
+})();
+</script>
+</body></html>

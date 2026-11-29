@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research · Biomolecular Simulation Group · University of Mississippi</title>
+<meta name="description" content="Research in the Biomolecular Simulation Group: AI/ML protein design, glycan molecular simulations, free-energy methods and biomedical informatics.">
+<meta property="og:title" content="Research · Biomolecular Simulation Group">
+<meta property="og:description" content="Research in the Biomolecular Simulation Group: AI/ML protein design, glycan molecular simulations, free-energy methods and biomedical informatics.">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="topbar">
+  <div class="container">
+    <span>Department of Biomedical Engineering · School of Engineering · The University of Mississippi</span>
+    <a href="https://www.olemiss.edu" target="_blank" rel="noopener">olemiss.edu</a>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 40 40" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2">
+  <circle cx="20" cy="20" r="5" fill="#ce1126" stroke="none"/>
+  <circle cx="7" cy="9" r="3.5"/><circle cx="33" cy="9" r="3.5"/><circle cx="7" cy="31" r="3.5"/><circle cx="33" cy="31" r="3.5"/>
+  <line x1="10" y1="11" x2="16.5" y2="16.5"/><line x1="30" y1="11" x2="23.5" y2="16.5"/>
+  <line x1="10" y1="29" x2="16.5" y2="23.5"/><line x1="30" y1="29" x2="23.5" y2="23.5"/>
+</svg>
+      <span class="brand-text"><strong>Biomolecular Simulation Group</strong><span>The University of Mississippi</span></span>
+    </a>
+    <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+    <nav class="nav" aria-label="Primary">
+      <a href="index.html">Home</a><a href="research.html">Research</a><a href="people.html">People</a><a href="publications.html">Publications</a><a href="teaching.html">Teaching</a><a href="news.html">News</a><a href="join.html">Join</a>
+    </nav>
+  </div>
+</header>
+<section class="page-header"><div class="container"><h1>Research</h1><p>Our research combines computational techniques and machine learning to understand the molecular mechanisms underlying biological processes, with a particular interest in the role of glycans and glycan-modifying enzymes in human health and disease.</p></div></section>
+<section class="section">
+  <div class="container">
+    <p class="lead">We develop and use molecular simulations, quantum chemistry, enhanced sampling and machine learning to study glycosylation and protein-glycan interactions, and to design proteins, glycomimetics, peptides and nanomaterials for drug discovery, diagnostics and targeted delivery. Work in the group falls into four areas.</p>
+
+    <div class="research-item" id="design">
+      <div class="fig"><img src="assets/img/research-design.svg" alt="Generative design pipeline producing a folded binder whose pocket engages a glycan" width="360" height="240" loading="lazy"></div>
+      <div>
+        <h3>Protein design, lectin design and engineering</h3>
+        <p>Glycans carry some of the clearest molecular signatures of disease, but the proteins that read them are scarce and often lack the affinity and selectivity a diagnostic or therapeutic needs. We design and engineer glycan-binding proteins computationally, using diffusion-based generative models and structure prediction, then filter candidates with molecular dynamics and free-energy calculations before experimental testing.</p>
+        <p>The pipeline spans natural and artificial lectins, single-chain antibodies (scFv) and short peptides. Engineering existing lectin scaffolds for sharper specificity runs alongside de novo design, since a redesigned natural binder is often the faster route to a usable reagent.</p>
+        <div class="tags"><span class="tag">Diffusion models</span><span class="tag">De novo design</span><span class="tag">Artificial lectins</span><span class="tag">Lectin engineering</span><span class="tag">scFv antibodies</span><span class="tag">Binding free energy</span></div>
+      </div>
+    </div>
+
+    <div class="research-item" id="glycosyltransferases">
+      <div class="fig"><img src="assets/img/research-gt.svg" alt="Glycosyltransferase active site transferring GlcNAc from UDP-GlcNAc to an acceptor, with the free-energy barrier below" width="360" height="240" loading="lazy"></div>
+      <div>
+        <h3>Glycosyltransferase reaction mechanism modeling</h3>
+        <p>Glycosyltransferases build the glycome, yet the chemistry of how they transfer a sugar, and how they choose one acceptor over another, is still debated for many families. We model these reactions directly, combining QM/MM calculations with molecular dynamics to map reaction pathways, locate transition states and quantify the barriers that separate competing mechanisms.</p>
+        <p>This work addresses substrate recognition and catalytic specificity in enzymes such as the MGAT family of N-acetylglucosaminyltransferases, and supports the structure-based design of inhibitors and substrate analogues.</p>
+        <div class="tags"><span class="tag-navy tag">QM/MM</span><span class="tag-navy tag">Reaction pathways</span><span class="tag-navy tag">Transition states</span><span class="tag-navy tag">Catalytic specificity</span><span class="tag-navy tag">Inhibitor design</span></div>
+      </div>
+    </div>
+
+    <div class="research-item" id="idps">
+      <div class="fig"><img src="assets/img/research-idp.svg" alt="Conformational ensemble of a disordered protein before and after O-GlcNAc modification" width="360" height="240" loading="lazy"></div>
+      <div>
+        <h3>Modeling the role of glycosylation in intrinsically disordered proteins</h3>
+        <p>Intrinsically disordered proteins have no single structure to solve, and a large fraction of them are glycosylated. Attaching a glycan reshapes the conformational ensemble: it shifts local propensities, changes the chain's dimensions and alters which partners the protein can engage. These effects are difficult to observe experimentally and well suited to simulation.</p>
+        <p>We use extended and enhanced-sampling molecular dynamics to characterize how O- and N-linked glycans modulate the ensembles of disordered regions, and how that modulation feeds through to binding, aggregation propensity and phase behavior.</p>
+        <div class="tags"><span class="tag">IDPs</span><span class="tag">Conformational ensembles</span><span class="tag">O-glycosylation</span><span class="tag">Enhanced sampling</span><span class="tag">Aggregation</span></div>
+      </div>
+    </div>
+
+    <div class="research-item" id="nanomaterials">
+      <div class="fig"><img src="assets/img/research-nano.svg" alt="A cationic polymer condensing an siRNA duplex into a polyplex nanoparticle" width="360" height="240" loading="lazy"></div>
+      <div>
+        <h3>Nanomaterial design for delivery</h3>
+        <p>Nucleic acid therapeutics fail or succeed on their delivery vehicle. We simulate the polymers and nanoparticles that carry such cargo, asking how chemistry, charge and architecture determine whether a carrier encapsulates its payload, stays stable in circulation and releases it in the right place.</p>
+        <p>Current work includes all-atom and coarse-grained simulation of polymer systems designed to encapsulate siRNA, covering complexation, packaging efficiency and the stability of the resulting assemblies, as well as glycan-functionalized nanoparticle surfaces for targeted uptake.</p>
+        <div class="tags"><span class="tag-navy tag">siRNA delivery</span><span class="tag-navy tag">Polymer simulation</span><span class="tag-navy tag">Coarse-grained MD</span><span class="tag-navy tag">Nanoparticles</span><span class="tag-navy tag">Encapsulation</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-alt">
+  <div class="container">
+    <div class="section-title"><span class="eyebrow">How we work</span><h2>Methods and infrastructure</h2></div>
+    <div class="grid grid-3">
+      <div class="card"><h3>Simulation</h3><p>AMBER and GROMACS molecular dynamics, GLYCAM and CHARMM carbohydrate force fields, replica-exchange and metadynamics enhanced sampling, and QM/MM for reaction chemistry.</p></div>
+      <div class="card"><h3>Design and prediction</h3><p>Diffusion-based generative models, structure prediction, docking across multiple engines, and free-energy pipelines for ranking designed binders.</p></div>
+      <div class="card"><h3>Computing</h3><p>GPU-accelerated local resources plus national high-performance computing allocations, with reproducible, version-controlled analysis workflows in Python.</p></div>
+    </div>
+  </div>
+</section>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>Biomolecular Simulation Group</h4>
+        <p>Department of Biomedical Engineering<br>The University of Mississippi<br>Brevard Hall, University, MS 38677</p>
+        <p><a href="mailto:sushil@olemiss.edu">sushil@olemiss.edu</a></p>
+      </div>
+      <div>
+        <h4>Site</h4>
+        <ul>
+          <li><a href="research.html">Research</a></li>
+          <li><a href="people.html">People</a></li>
+          <li><a href="publications.html">Publications</a></li>
+          <li><a href="teaching.html">Teaching</a></li>
+          <li><a href="news.html">News</a></li>
+          <li><a href="join.html">Join the lab</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="https://www.linkedin.com/in/sushil-mishra-16335a2a/" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://x.com/glycodynamics" target="_blank" rel="noopener">X / @glycodynamics</a></li>
+          <li><a href="https://pubmed.ncbi.nlm.nih.gov/?term=Mishra+SK%5BAuthor%5D+AND+%28glycan+OR+lectin+OR+carbohydrate%29" target="_blank" rel="noopener">PubMed</a></li>
+          <li><a href="https://olemiss.edu/profiles/sushil.php" target="_blank" rel="noopener">Faculty profile</a></li>
+          <li><a href="https://engineering.olemiss.edu" target="_blank" rel="noopener">School of Engineering</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Biomolecular Simulation Group, The University of Mississippi.</span>
+      <span>Built as a static site. No cookies, no tracking.</span>
+    </div>
+  </div>
+</footer>
+<script src="js/main.js"></script>
+
+</body></html>
