@@ -92,8 +92,8 @@ p { margin: 0 0 1em; }
 .hero svg.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
 /* On narrow screens the figure sits under the text, so fade it for contrast. */
 @media (max-width: 900px) { .hero svg.hero-bg { opacity: 0.32; } }
-.hero .container { position: relative; padding: 96px 20px; max-width: 900px; }
-.hero h1 { color: #fff; font-size: 3rem; margin-bottom: 0.4em; }
+.hero .container { position: relative; padding: 96px 20px; max-width: var(--max); }
+.hero h1 { color: #fff; font-size: 3rem; margin-bottom: 0.4em; max-width: 880px; }
 .hero p { font-size: 1.25rem; color: #d8deeb; max-width: 680px; }
 .hero .actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
 .btn {
@@ -129,6 +129,7 @@ p { margin: 0 0 1em; }
 
 /* ---------- Split (text + image) ---------- */
 .split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+.prose { max-width: 760px; }
 .split img { border-radius: var(--radius); box-shadow: var(--shadow); }
 
 /* ---------- Stats strip ---------- */
