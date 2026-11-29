@@ -73,6 +73,12 @@ text editor or replaced with a rendered image of the same proportions (3:2).
 **Change colors.** Edit the variables in `:root` at the top of `css/style.css`.
 `--navy` and `--red` drive almost everything.
 
+**After editing CSS or JS, run `python3 stamp.py`.** It appends a content hash
+to the `css/style.css` and `js/*.js` links on every page, so returning visitors
+get the new file instead of a cached copy. GitHub serves these files with a
+ten-minute cache, and without the stamp a layout change can look like it did
+not deploy. Commit the stamped pages along with your edit.
+
 **Change the navigation.** The nav markup is repeated in each HTML file. Edit the
 `<nav class="nav">` block in every page, or regenerate the pages from the build
 script noted below.
