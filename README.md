@@ -98,7 +98,22 @@ Dr. Mishra's authored papers and verified by affiliation and co-author.
 
 ## Deploying
 
-Any static host works. For the university's own hosting, copy the folder
-contents to the web root. For GitHub Pages, push to a repository and enable
-Pages on the default branch. All links are relative, so the site works from a
-subdirectory as well.
+The site is published with GitHub Pages at **https://glycodynamics.github.io**
+from the `main` branch of `glycodynamics/glycodynamics.github.io`.
+
+To publish a change:
+
+```bash
+cd /Users/sushil/softrepo/website
+git add -A
+git commit -m "Describe the change"
+git push
+```
+
+Pages rebuilds automatically and the update is live in about a minute. A
+`.nojekyll` file is present so GitHub serves the files as written rather than
+running them through Jekyll.
+
+Any other static host works too. For the university's own hosting, copy the
+folder contents to the web root. All links are relative, so the site also works
+from a subdirectory.
