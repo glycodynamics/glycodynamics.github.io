@@ -128,7 +128,8 @@ p { margin: 0 0 1em; }
 .card-link:hover .card { border-color: var(--red); }
 
 /* ---------- Split (text + image) ---------- */
-.split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: center; }
+.split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: start; }
+.split-wide { grid-template-columns: 1.4fr 1fr; }
 .prose { max-width: 760px; }
 .split img { border-radius: var(--radius); box-shadow: var(--shadow); }
 
@@ -204,9 +205,13 @@ p { margin: 0 0 1em; }
   border-left: 4px solid var(--red); background: var(--accent-soft); padding: 20px 24px; border-radius: 0 var(--radius) var(--radius) 0;
 }
 .callout p:last-child { margin: 0; }
-.contact-block { display: grid; gap: 10px; }
-.contact-block div { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; }
+.contact-block { display: grid; gap: 12px; }
+/* Only the row is a two-column grid. The inner text block must stay a plain
+   block, or it inherits the icon column and the address wraps in a narrow strip. */
+.contact-block > div { display: grid; grid-template-columns: 24px 1fr; gap: 12px; align-items: start; }
+.contact-block > div > div { display: block; }
 .contact-block svg { width: 22px; height: 22px; color: var(--red); margin-top: 3px; }
+.contact-block address { font-style: normal; line-height: 1.5; }
 .cta-band { background: var(--navy); color: #fff; padding: 56px 0; text-align: center; }
 .cta-band h2 { color: #fff; }
 .cta-band p { color: #d8deeb; max-width: 640px; margin: 0 auto 24px; }
@@ -236,11 +241,22 @@ p { margin: 0 0 1em; }
   .research-item { grid-template-columns: 1fr; gap: 18px; }
   .research-item .fig img { max-width: 420px; }
   .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
-  .split { grid-template-columns: 1fr; }
+  .split, .split-wide { grid-template-columns: 1fr; }
   .stats { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .hero h1 { font-size: 2.4rem; }
 }
+/* On the narrowest phones the long group name would push the menu button
+   off-screen, so shrink the lockup and let the name wrap. */
+@media (max-width: 430px) {
+  .brand { gap: 9px; }
+  .brand-mark { width: 32px; height: 32px; }
+  .brand-text strong { font-size: 0.92rem; white-space: normal; line-height: 1.1; }
+  .brand-text span { font-size: 0.68rem; white-space: normal; }
+  .site-header .container { height: auto; min-height: 64px; padding-top: 8px; padding-bottom: 8px; }
+  .nav { top: 100%; }
+}
+
 @media (max-width: 680px) {
   body { font-size: 16px; }
   h1 { font-size: 2rem; }
