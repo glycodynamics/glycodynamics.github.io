@@ -104,19 +104,28 @@ Dr. Mishra's authored papers and verified by affiliation and co-author.
 
 ## Deploying
 
-The site is published with GitHub Pages at **https://glycodynamics.github.io**
-from the `main` branch of `glycodynamics/glycodynamics.github.io`.
+The site is published with GitHub Pages from two repositories, on two
+different GitHub accounts, from this one folder:
 
-To publish a change:
+| Remote | Repository | Live at |
+| --- | --- | --- |
+| `origin` | `glycodynamics/glycodynamics.github.io` | https://glycodynamics.github.io |
+| `lab` | `glycodyn/glycodyn.github.io` | https://glycodyn.github.io |
+
+`origin` pushes over HTTPS using the GitHub CLI credential helper; `lab` pushes
+over SSH, because the SSH key on this machine belongs to the `glycodyn`
+account. To publish a change to both:
 
 ```bash
 cd /Users/sushil/softrepo/website
 git add -A
 git commit -m "Describe the change"
-git push
+git push origin main
+git push lab main
 ```
 
-Pages rebuilds automatically and the update is live in about a minute. A
+Pages rebuilds automatically and each update is live in about a minute. If you
+only want one of them, push only that remote. A
 `.nojekyll` file is present so GitHub serves the files as written rather than
 running them through Jekyll.
 
