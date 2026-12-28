@@ -9,7 +9,7 @@ Open any `.html` file in a browser, or serve the folder.
 ## Local preview
 
 ```bash
-cd /Users/sushil/softrepo/website
+cd /opt/software/apps/website
 python3 -m http.server 8000
 # then open http://localhost:8000
 ```
@@ -28,7 +28,7 @@ python3 -m http.server 8000
 | `css/style.css` | All styling. Colors are CSS variables at the top of the file |
 | `js/main.js` | Nav toggle, active-link highlighting, publication renderer |
 | `js/publications.js` | Publication data (37 entries) |
-| `assets/img/` | Headshot, favicon, and the four research figures (SVG) |
+| `assets/img/` | Headshot, favicon, and the research figures (JPEG) |
 
 ## Common edits
 
@@ -65,8 +65,8 @@ doctoral, master's or undergraduate grid. To add a photo, drop the file in
 **Change a research direction.** Each one is a `.research-item` block in
 `research.html` with its own `id` and its own figure in `assets/img/`. The
 matching summary card on `index.html` links to that `id`, so update both if you
-rename a section. The figures are hand-written SVG, so they can be edited in a
-text editor or replaced with a rendered image of the same proportions (3:2).
+rename a section. The figures are JPEGs with a caption and credit below each one.
+Original, full-size images stay in `images/`, which git ignores.
 
 **Add a course.** Copy a `.course` block in `teaching.html`.
 
@@ -99,8 +99,6 @@ Dr. Mishra's authored papers and verified by affiliation and co-author.
 - Google Scholar and ORCID links, which are not on the current university
   profile. Add them to the footer in each page and to the PI links on
   `people.html`.
-- Research figures. The research page is text-only; a rendered structure or
-  simulation snapshot per section would strengthen it.
 
 ## Deploying
 
@@ -117,7 +115,7 @@ over SSH, because the SSH key on this machine belongs to the `glycodyn`
 account. To publish a change to both:
 
 ```bash
-cd /Users/sushil/softrepo/website
+cd /opt/software/apps/website
 git add -A
 git commit -m "Describe the change"
 git push origin main

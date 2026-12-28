@@ -9,7 +9,7 @@
 <meta property="og:description" content="Research in the Biomolecular Simulation Group: AI/ML protein design, glycan molecular simulations, free-energy methods and biomedical informatics.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=83df11b3">
+<link rel="stylesheet" href="css/style.css?v=a11c10eb">
 </head>
 <body>
 <div class="topbar">
@@ -41,7 +41,7 @@
     <p class="lead">We develop and use molecular simulations, quantum chemistry, enhanced sampling and machine learning to study glycosylation and protein-glycan interactions, and to design proteins, glycomimetics, peptides and nanomaterials for drug discovery, diagnostics and targeted delivery. Work in the group falls into four areas.</p>
 
     <div class="research-item" id="design">
-      <div class="fig"><img src="assets/img/research-design.svg" alt="Generative design pipeline producing a folded binder whose pocket engages a glycan" width="360" height="240" loading="lazy"></div>
+      <figure class="fig"><a href="assets/img/research-lectin-rsl.jpg"><img src="assets/img/research-lectin-rsl.jpg" alt="Ribbon structure of the RSL lectin trimer with bound sugars, and a close-up of fucose stacked against tryptophan 76" width="1100" height="828" loading="lazy"></a><figcaption><em>Ralstonia solanacearum</em> lectin (RSL) with bound fucose. The inset shows CH–π stacking and polar contacts in one binding site.</figcaption></figure>
       <div>
         <h3>Protein design, lectin design and engineering</h3>
         <p>Glycans carry some of the clearest molecular signatures of disease, but the proteins that read them are scarce and often lack the affinity and selectivity a diagnostic or therapeutic needs. We design and engineer glycan-binding proteins computationally, using diffusion-based generative models and structure prediction, then filter candidates with molecular dynamics and free-energy calculations before experimental testing.</p>
@@ -51,17 +51,21 @@
     </div>
 
     <div class="research-item" id="glycosyltransferases">
-      <div class="fig"><img src="assets/img/research-gt.svg" alt="Glycosyltransferase active site transferring GlcNAc from UDP-GlcNAc to an acceptor, with the free-energy barrier below" width="360" height="240" loading="lazy"></div>
+      <figure class="fig"><a href="assets/img/research-b4galnt3.jpg"><img src="assets/img/research-b4galnt3.jpg" alt="Model of the B4GALNT3 catalytic domain with UDP-GalNAc and a biantennary N-glycan in the active site" width="460" height="392" loading="lazy"></a><figcaption>Model of the B4GALNT3 catalytic domain with the donor UDP-GalNAc (tan) and a biantennary N-glycan acceptor (green); its α1-3 and α1-6 arms are labeled. See <a href="https://doi.org/10.1016/j.jbc.2026.113729">Tokoro et al., J Biol Chem 2026</a>.</figcaption></figure>
       <div>
-        <h3>Glycosyltransferase reaction mechanism modeling</h3>
-        <p>Glycosyltransferases build the glycome, yet the chemistry of how they transfer a sugar, and how they choose one acceptor over another, is still debated for many families. We model these reactions directly, combining QM/MM calculations with molecular dynamics to map reaction pathways, locate transition states and quantify the barriers that separate competing mechanisms.</p>
-        <p>This work addresses substrate recognition and catalytic specificity in enzymes such as the MGAT family of N-acetylglucosaminyltransferases, and supports the structure-based design of inhibitors and substrate analogues.</p>
-        <div class="tags"><span class="tag-navy tag">QM/MM</span><span class="tag-navy tag">Reaction pathways</span><span class="tag-navy tag">Transition states</span><span class="tag-navy tag">Catalytic specificity</span><span class="tag-navy tag">Inhibitor design</span></div>
+        <h3>Structure, function and kinetics of glycosyltransferases</h3>
+        <p>Glycosyltransferases build and extend the glycans found on proteins. Among them, the N-acetylglucosaminyltransferases (GnTs, or MGATs) add the GlcNAc branches that determine the architecture of N-glycans. Closely related enzymes can differ markedly in activity and substrate preference. We study how these enzymes bind their glycan and glycoprotein substrates, and how differences in sequence, structure and dynamics account for differences in their kinetics.</p>
+        <p>With experimental collaborators, we compare sister enzymes such as GnT-V and GnT-IX, where a single residue, R304, is crucial for the specificity of GnT-IX toward O-mannose glycans. In GnT-IVa and GnT-IVb we examine the non-catalytic lectin domain. It recognizes the branched product glycan, is required for activity toward glycoproteins but not free glycans, and can be regulated by the enzyme’s own N-glycan. We also study B4GALNT3 and B4GALNT4, homologous enzymes that synthesize LacdiNAc but differ in N-glycan branch specificity and protein substrate selectivity.</p>
+        <div class="tags"><span class="tag-navy tag">GnT-IV, GnT-V, GnT-IX</span><span class="tag-navy tag">B4GALNT3/4</span><span class="tag-navy tag">Glycan recognition</span><span class="tag-navy tag">Substrate specificity</span><span class="tag-navy tag">Lectin domains</span><span class="tag-navy tag">Enzyme kinetics</span><span class="tag-navy tag">Inhibitor design</span></div>
+      </div>
+      <div class="fig-row">
+        <figure class="fig"><a href="assets/img/research-gnt-sites.jpg"><img src="assets/img/research-gnt-sites.jpg" alt="Acceptor binding sites of GnT-IX with an O-mannose glycan and GnT-V with an N-glycan, with key residues labeled" width="1600" height="569" loading="lazy"></a><figcaption>Acceptor binding sites compared: GnT-IX model with a docked O-mannose acceptor (left) and GnT-V crystal structure with an N-glycan acceptor, PDB 6YJU (right). <a href="https://doi.org/10.1016/j.jbc.2026.111140">Itoh et al., J Biol Chem 2026</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</figcaption></figure>
+        <figure class="fig"><a href="assets/img/research-gnt4-lectin.jpg"><img src="assets/img/research-gnt4-lectin.jpg" alt="Lectin domain of GnT-IV with a bound GlcNAc" width="900" height="708" loading="lazy"></a><figcaption>GnT-IV lectin domain (blue) with bound GlcNAc (yellow). Rendered from the <em>Bombyx mori</em> crystal structure, <a href="https://www.rcsb.org/structure/7XTN">PDB 7XTN</a>.</figcaption></figure>
       </div>
     </div>
 
     <div class="research-item" id="idps">
-      <div class="fig"><img src="assets/img/research-idp.svg" alt="Conformational ensemble of a disordered protein before and after O-GlcNAc modification" width="360" height="240" loading="lazy"></div>
+      <figure class="fig"><a href="assets/img/research-tau.jpg"><img src="assets/img/research-tau.jpg" alt="Surface representations of tau filaments from Alzheimer disease and Pick disease colored by residue type" width="1400" height="476" loading="lazy"></a><figcaption>Tau, an intrinsically disordered protein, adopts different filament folds in Alzheimer’s (Tau<sup>AD</sup>) and Pick’s (Tau<sup>PiD</sup>) disease. Colored by residue type; S labels mark surface binding sites. See <a href="https://doi.org/10.3390/ijms22010349">Int J Mol Sci 2020</a>.</figcaption></figure>
       <div>
         <h3>Modeling the role of glycosylation in intrinsically disordered proteins</h3>
         <p>Intrinsically disordered proteins have no single structure to solve, and a large fraction of them are glycosylated. Attaching a glycan reshapes the conformational ensemble: it shifts local propensities, changes the chain's dimensions and alters which partners the protein can engage. These effects are difficult to observe experimentally and well suited to simulation.</p>
@@ -71,7 +75,7 @@
     </div>
 
     <div class="research-item" id="nanomaterials">
-      <div class="fig"><img src="assets/img/research-nano.svg" alt="A cationic polymer condensing an siRNA duplex into a polyplex nanoparticle" width="360" height="240" loading="lazy"></div>
+      <figure class="fig"><a href="assets/img/research-delivery.jpg"><img src="assets/img/research-delivery.jpg" alt="Schematic of glycan-decorated carriers binding to receptors on a cell surface" width="1100" height="549" loading="lazy"></a><figcaption>Glycan-decorated carriers can target receptors on the cell surface (schematic).</figcaption></figure>
       <div>
         <h3>Nanomaterial design for delivery</h3>
         <p>Nucleic acid therapeutics fail or succeed on their delivery vehicle. We simulate the polymers and nanoparticles that carry such cargo, asking how chemistry, charge and architecture determine whether a carrier encapsulates its payload, stays stable in circulation and releases it in the right place.</p>
@@ -86,7 +90,7 @@
   <div class="container">
     <div class="section-title"><span class="eyebrow">How we work</span><h2>Methods and infrastructure</h2></div>
     <div class="grid grid-3">
-      <div class="card"><h3>Simulation</h3><p>AMBER and GROMACS molecular dynamics, GLYCAM and CHARMM carbohydrate force fields, replica-exchange and metadynamics enhanced sampling, and QM/MM for reaction chemistry.</p></div>
+      <div class="card"><h3>Simulation</h3><p>AMBER and GROMACS molecular dynamics, GLYCAM and CHARMM carbohydrate force fields, replica-exchange and metadynamics enhanced sampling, and free-energy calculations.</p></div>
       <div class="card"><h3>Design and prediction</h3><p>Diffusion-based generative models, structure prediction, docking across multiple engines, and free-energy pipelines for ranking designed binders.</p></div>
       <div class="card"><h3>Computing</h3><p>GPU-accelerated local resources plus national high-performance computing allocations, with reproducible, version-controlled analysis workflows in Python.</p></div>
     </div>
