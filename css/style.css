@@ -113,9 +113,9 @@ p { margin: 0 0 1em; }
 
 /* ---------- Grid + cards ---------- */
 .grid { display: grid; gap: 24px; }
-.grid-2 { grid-template-columns: repeat(2, 1fr); }
-.grid-3 { grid-template-columns: repeat(3, 1fr); }
-.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.grid-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.grid-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .card {
   background: var(--bg-card); border: 1px solid var(--line); border-radius: var(--radius);
   padding: 28px; box-shadow: var(--shadow);
@@ -123,7 +123,9 @@ p { margin: 0 0 1em; }
 .card h3 { margin-top: 0; }
 .card .icon { width: 44px; height: 44px; color: var(--red); margin-bottom: 14px; }
 .card p:last-child { margin-bottom: 0; }
-.card-link { color: inherit; }
+/* Cards in a row share one height, whatever the length of their text. */
+.card-link { color: inherit; display: block; height: 100%; }
+.card-link .card { height: 100%; border-top: 3px solid var(--red); }
 .card-link:hover { text-decoration: none; }
 .card-link:hover .card { border-color: var(--red); }
 
@@ -131,6 +133,9 @@ p { margin: 0 0 1em; }
 .split { display: grid; grid-template-columns: 1.3fr 1fr; gap: 48px; align-items: start; }
 .split-wide { grid-template-columns: 1.4fr 1fr; }
 .prose { max-width: 760px; }
+/* Full-width, justified text. Phones keep left alignment to avoid wide gaps. */
+.about p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+@media (max-width: 680px) { .about p { text-align: left; } }
 .split img { border-radius: var(--radius); box-shadow: var(--shadow); }
 
 /* ---------- Stats strip ---------- */
