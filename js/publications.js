@@ -1,6 +1,6 @@
 // Publications for the Biomolecular Simulation Group website.
 // Add new entries at the top. Fields: year, journal, title, authors (array, "Last FM" style),
-// doi, pmid, volume, issue, pages, preprint (true/false).
+// doi, pmid, volume, issue, pages, preprint (true/false), chapter (true for a book chapter).
 // Any author matching /Mishra S/ is highlighted automatically on the page.
 window.PUBLICATIONS = [
   {
@@ -123,10 +123,10 @@ window.PUBLICATIONS = [
     "preprint": false
   },
   {
-    "pmid": "39975250",
+    "pmid": "41425802",
     "year": 2025,
-    "journal": "bioRxiv",
-    "title": "1,2,4-Triazole-based first-in-class non-nucleoside inhibitors of bacterial enzyme MraY",
+    "journal": "ACS Bio Med Chem Au",
+    "title": "1,2,4-Triazole-Based First-in-Class Non-Nucleoside Inhibitors of the Bacterial Enzyme MraY",
     "authors": [
       "Berida T",
       "Huang TY",
@@ -134,19 +134,21 @@ window.PUBLICATIONS = [
       "Lutz M",
       "McKee SR",
       "Kagerah N",
-      "Manning D",
+      "Manning DL",
       "Jahan ME",
-      "Mishra SK",
+      "Mishra S",
+      "Herrmann J",
+      "Müller R",
       "Doerksen RJ",
       "Stallings CL",
       "Ducho C",
       "Roy S"
     ],
-    "doi": "10.1101/2025.01.30.635793",
-    "volume": "",
-    "issue": "",
-    "pages": "",
-    "preprint": true
+    "doi": "10.1021/acsbiomedchemau.5c00158",
+    "volume": "5",
+    "issue": "6",
+    "pages": "966-981",
+    "preprint": false
   },
   {
     "pmid": "38843838",
@@ -816,6 +818,23 @@ window.PUBLICATIONS = [
     "preprint": false
   },
   {
+    "pmid": "27398717",
+    "year": 2016,
+    "journal": "J Org Chem",
+    "title": "Phenanthrylene-butadiynylene and Phenanthrylene-thienylene Macrocycles: Synthesis, Structure, and Properties",
+    "authors": [
+      "Phulwale BV",
+      "Mishra SK",
+      "Nečas M",
+      "Mazal C"
+    ],
+    "doi": "10.1021/acs.joc.6b00814",
+    "volume": "81",
+    "issue": "15",
+    "pages": "6244-6252",
+    "preprint": false
+  },
+  {
     "pmid": "26575767",
     "year": 2015,
     "journal": "J Chem Theory Comput",
@@ -901,6 +920,23 @@ window.PUBLICATIONS = [
     "volume": "7",
     "issue": "10",
     "pages": "e46032",
+    "preprint": false
+  },
+  {
+    "year": 2012,
+    "journal": "Protein Engineering (InTech)",
+    "title": "In Silico Engineering of Proteins That Recognize Small Molecules",
+    "authors": [
+      "Mishra SK",
+      "Demo G",
+      "Koča J",
+      "Wimmerová M"
+    ],
+    "doi": "10.5772/28001",
+    "volume": "",
+    "issue": "",
+    "pages": "307-344",
+    "chapter": true,
     "preprint": false
   }
 ];

@@ -138,12 +138,6 @@ p { margin: 0 0 1em; }
 @media (max-width: 680px) { .about p { text-align: left; } }
 .split img { border-radius: var(--radius); box-shadow: var(--shadow); }
 
-/* ---------- Stats strip ---------- */
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
-.stat { text-align: center; padding: 20px 10px; border-left: 3px solid var(--red); background: var(--bg-card); border-radius: 6px; box-shadow: var(--shadow); }
-.stat strong { display: block; font-size: 2rem; color: var(--navy); line-height: 1; }
-.stat span { font-size: 0.85rem; color: var(--muted); }
-
 /* ---------- Research page ---------- */
 .research-item { display: grid; grid-template-columns: 320px 1fr; gap: 36px; padding: 36px 0; border-bottom: 1px solid var(--line); align-items: start; }
 .research-item:last-child { border-bottom: 0; }
@@ -183,6 +177,8 @@ p { margin: 0 0 1em; }
 }
 .pub-controls input { flex: 1; min-width: 220px; }
 .pub-year { font-size: 1.4rem; color: var(--navy); margin: 32px 0 12px; padding-bottom: 6px; border-bottom: 2px solid var(--red); }
+.pub-era { margin: 8px 0 0; }
+.pub + .pub-era { margin-top: 72px; }
 .pub { padding: 14px 0 14px 18px; border-left: 3px solid var(--line); margin-bottom: 10px; }
 .pub:hover { border-left-color: var(--red); }
 .pub .title { font-weight: 600; color: var(--navy); margin-bottom: 2px; }
@@ -251,7 +247,6 @@ p { margin: 0 0 1em; }
   .research-item .fig img { max-width: 560px; }
   .grid-3, .grid-4 { grid-template-columns: repeat(2, 1fr); }
   .split, .split-wide { grid-template-columns: 1fr; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .hero h1 { font-size: 2.4rem; }
 }

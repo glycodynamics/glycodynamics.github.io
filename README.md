@@ -18,7 +18,7 @@ python3 -m http.server 8000
 
 | Path | Purpose |
 | --- | --- |
-| `index.html` | Home page: hero, research summary, about, stats, recent papers |
+| `index.html` | Home page: hero, research summary, about, recent papers |
 | `research.html` | Four research directions and methods |
 | `people.html` | PI profile, education and appointments, students |
 | `publications.html` | Searchable, year-filterable publication list |
@@ -27,7 +27,7 @@ python3 -m http.server 8000
 | `join.html` | Open positions, what we look for, contact details |
 | `css/style.css` | All styling. Colors are CSS variables at the top of the file |
 | `js/main.js` | Nav toggle, active-link highlighting, publication renderer |
-| `js/publications.js` | Publication data (37 entries) |
+| `js/publications.js` | Publication data (39 entries) |
 | `assets/img/` | Headshot, favicon, and the research figures (JPEG) |
 
 ## Common edits
