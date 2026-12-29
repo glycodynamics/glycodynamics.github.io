@@ -9,7 +9,7 @@
 <meta property="og:description" content="Research in the Biomolecular Simulation Group: AI/ML protein design, glycan molecular simulations, free-energy methods and biomedical informatics.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=14afc3ef">
+<link rel="stylesheet" href="css/style.css?v=468b07ff">
 </head>
 <body>
 <div class="topbar">
@@ -59,10 +59,6 @@
         <p>Our work also includes heparan-6-O-endosulfatase 2 (Sulf-2), a cancer-related enzyme that modifies the sulfation of heparan sulfate proteoglycans. We use molecular dynamics to examine how heparin and marine sulfated glycans bind to Sulf-2, in support of <a href="https://doi.org/10.1093/glycob/cwaf025">inhibitor development</a>.</p>
         <div class="tags"><span class="tag-navy tag">GnT-IV, GnT-V, GnT-IX</span><span class="tag-navy tag">B4GALNT3/4</span><span class="tag-navy tag">Sulf-2</span><span class="tag-navy tag">Glycan recognition</span><span class="tag-navy tag">Substrate specificity</span><span class="tag-navy tag">Lectin domains</span><span class="tag-navy tag">Enzyme kinetics</span><span class="tag-navy tag">Inhibitor design</span></div>
       </div>
-      <div class="fig-row">
-        <figure class="fig"><a href="assets/img/research-gnt-sites.jpg"><img src="assets/img/research-gnt-sites.jpg" alt="Acceptor binding sites of GnT-IX with an O-mannose glycan and GnT-V with an N-glycan, with key residues labeled" width="1600" height="569" loading="lazy"></a><figcaption>Acceptor binding sites compared: GnT-IX model with a docked O-mannose acceptor (left) and GnT-V crystal structure with an N-glycan acceptor, PDB 6YJU (right). <a href="https://doi.org/10.1016/j.jbc.2026.111140">Itoh et al., J Biol Chem 2026</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, cropped.</figcaption></figure>
-        <figure class="fig"><a href="assets/img/research-gnt4-lectin.jpg"><img src="assets/img/research-gnt4-lectin.jpg" alt="Lectin domain of GnT-IV with a bound GlcNAc" width="900" height="708" loading="lazy"></a><figcaption>GnT-IV lectin domain (blue) with bound GlcNAc (yellow). Rendered from the <em>Bombyx mori</em> crystal structure, <a href="https://www.rcsb.org/structure/7XTN">PDB 7XTN</a>.</figcaption></figure>
-      </div>
     </div>
 
     <div class="research-item" id="idps">
@@ -91,9 +87,9 @@
   <div class="container">
     <div class="section-title"><span class="eyebrow">How we work</span><h2>Methods and infrastructure</h2></div>
     <div class="grid grid-3">
-      <div class="card"><h3>Simulation</h3><p>AMBER and GROMACS molecular dynamics, GLYCAM and CHARMM carbohydrate force fields, replica-exchange and metadynamics enhanced sampling, and free-energy calculations.</p></div>
-      <div class="card"><h3>Design and prediction</h3><p>Diffusion-based generative models, structure prediction, docking across multiple engines, and free-energy pipelines for ranking designed binders.</p></div>
-      <div class="card"><h3>Computing</h3><p>GPU-accelerated local resources plus national high-performance computing allocations, with reproducible, version-controlled analysis workflows in Python.</p></div>
+      <div class="card"><h3>Molecular simulation</h3><p>All-atom molecular dynamics with AMBER and GROMACS, using GLYCAM and CHARMM carbohydrate force fields. We apply enhanced sampling (replica exchange, metadynamics and Gaussian accelerated MD), coarse-grained models for larger assemblies, and free-energy calculations including alchemical methods, umbrella sampling and MM/GBSA.</p></div>
+      <div class="card"><h3>Design and prediction</h3><p>AI models for structure prediction and protein design, including diffusion-based methods such as RFdiffusion. Our in-house web platform, GlycoWorkbench, runs AlphaFold 3, Boltz-2 and LigandMPNN alongside tools developed in the lab: GlycoBind-AF3 for glycoprotein complexes, GPSetup for glycoprotein simulations, and PolySetup for polymer and nucleic acid systems.</p></div>
+      <div class="card"><h3>Computing resources</h3><p>GPU workstations in the lab, the Mississippi Center for Supercomputing Research (MCSR), and national systems through ACCESS allocations: Delta and DeltaAI (NCSA), Expanse (SDSC), Bridges-2 (PSC) and ACES (Texas A&amp;M).</p></div>
     </div>
   </div>
 </section>
