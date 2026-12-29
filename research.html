@@ -9,7 +9,7 @@
 <meta property="og:description" content="Research in the Biomolecular Simulation Group: AI/ML protein design, glycan molecular simulations, free-energy methods and biomedical informatics.">
 <meta property="og:type" content="website">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="css/style.css?v=468b07ff">
+<link rel="stylesheet" href="css/style.css?v=5c5ee31b">
 </head>
 <body>
 <div class="topbar">
@@ -87,9 +87,36 @@
   <div class="container">
     <div class="section-title"><span class="eyebrow">How we work</span><h2>Methods and infrastructure</h2></div>
     <div class="grid grid-3">
-      <div class="card"><h3>Molecular simulation</h3><p>All-atom molecular dynamics with AMBER and GROMACS, using GLYCAM and CHARMM carbohydrate force fields. We apply enhanced sampling (replica exchange, metadynamics and Gaussian accelerated MD), coarse-grained models for larger assemblies, and free-energy calculations including alchemical methods, umbrella sampling and MM/GBSA.</p></div>
-      <div class="card"><h3>Design and prediction</h3><p>AI models for structure prediction and protein design, including diffusion-based methods such as RFdiffusion. Our in-house web platform, GlycoWorkbench, runs AlphaFold 3, Boltz-2 and LigandMPNN alongside tools developed in the lab: GlycoBind-AF3 for glycoprotein complexes, GPSetup for glycoprotein simulations, and PolySetup for polymer and nucleic acid systems.</p></div>
-      <div class="card"><h3>Computing resources</h3><p>GPU workstations in the lab, the Mississippi Center for Supercomputing Research (MCSR), and national systems through ACCESS allocations: Delta and DeltaAI (NCSA), Expanse (SDSC), Bridges-2 (PSC) and ACES (Texas A&amp;M).</p></div>
+      <div class="card"><h3>Molecular simulation</h3>
+        <ul class="card-list">
+          <li>All-atom MD (AMBER, GROMACS)</li>
+          <li>GLYCAM and CHARMM force fields</li>
+          <li>Enhanced sampling (REMD, metadynamics, GaMD)</li>
+          <li>Coarse-grained simulation</li>
+          <li>Free-energy calculations (FEP/TI, umbrella sampling, MM/GBSA)</li>
+        </ul>
+      </div>
+      <div class="card"><h3>Design and prediction</h3>
+        <ul class="card-list">
+          <li>AlphaFold 3 and Boltz-2</li>
+          <li>RFdiffusion and LigandMPNN</li>
+          <li>GlycoWorkbench, our in-house web platform</li>
+          <li>GlycoBind-AF3: glycoprotein complexes</li>
+          <li>GPSetup: glycoprotein MD</li>
+          <li>PolySetup: polymer and nucleic acid MD</li>
+        </ul>
+      </div>
+      <div class="card"><h3>Computing resources</h3>
+        <ul class="card-list">
+          <li>Lab GPU workstations</li>
+          <li>MCSR (Mississippi)</li>
+          <li>Delta and DeltaAI (NCSA)*</li>
+          <li>Expanse (SDSC)*</li>
+          <li>Bridges-2 (PSC)*</li>
+          <li>ACES (Texas A&amp;M)*</li>
+        </ul>
+        <p class="small muted">* Through ACCESS allocations</p>
+      </div>
     </div>
   </div>
 </section>

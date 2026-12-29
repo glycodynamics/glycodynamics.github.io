@@ -123,6 +123,10 @@ p { margin: 0 0 1em; }
 .card h3 { margin-top: 0; }
 .card .icon { width: 44px; height: 44px; color: var(--red); margin-bottom: 14px; }
 .card p:last-child { margin-bottom: 0; }
+.card-list { margin: 0; padding-left: 1.1em; }
+.card-list li { margin-bottom: 0.4em; line-height: 1.45; }
+.card-list li::marker { color: var(--red); }
+.card-list + p { margin-top: 0.8em; }
 /* Cards in a row share one height, whatever the length of their text. */
 .card-link { color: inherit; display: block; height: 100%; }
 .card-link .card { height: 100%; border-top: 3px solid var(--red); }
